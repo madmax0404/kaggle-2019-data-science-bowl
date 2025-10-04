@@ -78,3 +78,6 @@ I distilled those experiments into the production modules so readers see the fin
 - Thanks to **Booz Allen Hamilton** for organizing the competition and releasing the learning analytics dataset.
 - Gratitude to my teammate whose experimentation helped shape the blended feature set and validation flow.
 - Appreciation for the open-source community behind pandas, numpy, scikit-learn, LightGBM, and the Kaggle API—this project stands on their shoulders.
+
+## License
+Code © 2025 Jongyun Han (Max). Released under the MIT License. See the LICENSE file for details.
