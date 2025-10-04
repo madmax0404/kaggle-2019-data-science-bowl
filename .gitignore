@@ -1,0 +1,19 @@
+# Environments
+.venv/
+.env/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Data outputs
+/data/
+outputs/
+models/
+artifacts/
+
+# Jupyter
+*.nbconvert.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
